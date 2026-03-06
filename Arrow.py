@@ -1,0 +1,6 @@
+u = float(input("Enter shaft height (u): "))
+m = float(input("Enter shaft length (m): "))
+n = float(input("Enter head length (n): "))
+h = float(input("Enter total head height: ")) 
+area_arrow = (u * m) + (0.5 * h * n)
+print(f"Area of the arrow: {area_arrow}")
